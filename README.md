@@ -19,12 +19,14 @@ Lately I focus on AI-assisted delivery: integrating LLMs into products and build
 - **Data:** PostgreSQL, MongoDB
 - **Cloud & DevOps:** AWS, Azure, Docker, Kubernetes
 - **Tooling:** Rust, Python, VS Code extensions
+- **Also in side projects:** Java / Spring Boot, Go (Gin), Flutter, React Native
 
 ## Featured projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
 | [evren-rs](https://github.com/necmettincimen/evren-rs) · [evren-cli](https://github.com/necmettincimen/evren-cli) · [evren-vscode](https://github.com/necmettincimen/evren-vscode) | EVREN: terminal console and developer tooling for the EVREN LLM platform, with a Rust rewrite for single-binary distribution and a VS Code chat panel | Rust, Python, TypeScript |
+| [ai-core](https://github.com/necmettincimen/ai-core) | Enterprise AI assistant Web API | .NET 10, ASP.NET Core |
 | [nec-ocelot-gateway](https://github.com/necmettincimen/nec-ocelot-gateway) | Ocelot-based API gateway for a .NET microservice architecture: routing, aggregation, auth forwarding, rate limiting | .NET, Ocelot, Docker |
 | [cms-api](https://github.com/necmettincimen/cms-api) | Content management API with JWT authentication, role-based access and a pluggable multi-database data layer | ASP.NET Core |
 | [nec-sys](https://github.com/necmettincimen/nec-sys) | Enterprise management app | Angular, DevExtreme, ASP.NET Core |
