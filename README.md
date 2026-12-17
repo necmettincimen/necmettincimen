@@ -1,6 +1,6 @@
 # Necmettin Cimen
 
-**Senior Software Engineer | Full Stack (.NET, Node.js, React) | AI Agents & Developer Tooling**
+**Senior Full Stack Engineer (.NET · React) | Multi-tenant SaaS | AI Developer Tooling**
 
 Istanbul, Türkiye
 
