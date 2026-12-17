@@ -4,7 +4,7 @@
 
 Istanbul, Türkiye
 
-Senior full stack engineer with 9+ years of building web applications and backend services, from ASP.NET MVC to cloud-native .NET and Node.js microservices. Most of my work is end-to-end product development: React and Vue.js frontends, .NET and Node.js APIs, PostgreSQL and MongoDB, Docker and Kubernetes on AWS and Azure, across logistics, insurance and enterprise software.
+Senior full stack engineer building web applications and backend services, from ASP.NET MVC to cloud-native .NET and Node.js microservices. Most of my work is end-to-end product development: React and Vue.js frontends, .NET and Node.js APIs, PostgreSQL and MongoDB, Docker and Kubernetes on AWS and Azure, across logistics, insurance and enterprise software.
 
 Happy to contribute to open-source and volunteer projects.
 
