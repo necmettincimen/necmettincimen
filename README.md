@@ -30,6 +30,7 @@ Lately I focus on AI-assisted delivery: integrating LLMs into products and build
 | [nec-sys](https://github.com/necmettincimen/nec-sys) | Enterprise management app | Angular, DevExtreme, ASP.NET Core |
 | [task-manager](https://github.com/necmettincimen/task-manager) | Task management web app (university project) | ASP.NET Core MVC |
 | [picsum](https://github.com/necmettincimen/picsum) | Photo gallery on the Lorem Picsum API with infinite scroll, lazy loading and author filtering | React |
+| [kodluyoruz-hackathon](https://github.com/necmettincimen/kodluyoruz-hackathon) · [demo](https://necmettincimen.github.io/kodluyoruz-hackathon/) | Kodluyoruz hackathon project, 2nd place as a team | React, TypeScript, Redux |
 
 ## Experience
 
