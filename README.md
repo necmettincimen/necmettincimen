@@ -1,16 +1,16 @@
 # Necmettin Cimen
 
-**Senior Full Stack Engineer (.NET · React) | Multi-tenant SaaS | AI Developer Tooling**
+**Software Engineer (.NET · React) | Multi-tenant SaaS | AI Developer Tooling**
 
 Istanbul, Türkiye
 
-Senior full stack engineer building web applications and backend services, from ASP.NET MVC to cloud-native .NET and Node.js microservices. Most of my work is end-to-end product development: React and Vue.js frontends, .NET and Node.js APIs, PostgreSQL and MongoDB, Docker and Kubernetes on AWS and Azure, across logistics, insurance and enterprise software.
+Software engineer building web applications and backend services, from ASP.NET MVC to cloud-native .NET and Node.js microservices. Most of my work is end-to-end product development: React and Vue.js frontends, .NET and Node.js APIs, PostgreSQL and MongoDB, Docker and Kubernetes on AWS and Azure, across logistics, insurance and enterprise software.
 
 Happy to contribute to open-source and volunteer projects.
 
 ## Current focus
 
-Lately I focus on AI-assisted delivery: integrating LLMs into products and building developer tools and agent workflows with a human in the loop. I maintain **EVREN**, an open-source AI coding assistant (Rust/Python CLI and a VS Code extension).
+In my own time I build open-source developer tools: I maintain **EVREN**, a personal MIT-licensed AI coding assistant (Rust/Python CLI and a VS Code extension).
 
 ## Tech stack
 
@@ -25,8 +25,8 @@ Lately I focus on AI-assisted delivery: integrating LLMs into products and build
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [evren-rs](https://github.com/necmettincimen/evren-rs) · [evren-cli](https://github.com/necmettincimen/evren-cli) · [evren-vscode](https://github.com/necmettincimen/evren-vscode) | EVREN: terminal console and developer tooling for the EVREN LLM platform, with a Rust rewrite for single-binary distribution and a VS Code chat panel | Rust, Python, TypeScript |
-| [ai-core](https://github.com/necmettincimen/ai-core) | Enterprise AI assistant Web API | .NET 10, ASP.NET Core |
+| [evren-rs](https://github.com/necmettincimen/evren-rs) · [evren-cli](https://github.com/necmettincimen/evren-cli) · [evren-vscode](https://github.com/necmettincimen/evren-vscode) | EVREN: personal open-source AI coding assistant — terminal CLI and developer tooling, with a Rust rewrite for single-binary distribution and a VS Code chat panel | Rust, Python, TypeScript |
+| [ai-core](https://github.com/necmettincimen/ai-core) | Personal open-source AI assistant Web API | .NET 10, ASP.NET Core |
 | [nec-ocelot-gateway](https://github.com/necmettincimen/nec-ocelot-gateway) | Ocelot-based API gateway for a .NET microservice architecture: routing, aggregation, auth forwarding, rate limiting | .NET, Ocelot, Docker |
 | [cms-api](https://github.com/necmettincimen/cms-api) | Content management API with JWT authentication, role-based access and a pluggable multi-database data layer | ASP.NET Core |
 | [nec-sys](https://github.com/necmettincimen/nec-sys) | Enterprise management app | Angular, DevExtreme, ASP.NET Core |
