@@ -6,20 +6,9 @@ Istanbul, Türkiye
 
 Software engineer building web applications and backend services, from ASP.NET MVC to cloud-native .NET and Node.js microservices. Most of my work is end-to-end product development: React and Vue.js frontends, .NET and Node.js APIs, PostgreSQL and MongoDB, Docker and Kubernetes on AWS and Azure, across logistics, insurance and enterprise software.
 
+At work I have built AI-powered components and no-code visual builders, and I use AI-assisted development practices in day-to-day delivery. In my own time I build open-source developer tools: I maintain **EVREN**, a personal MIT-licensed AI coding assistant (Rust/Python CLI and a VS Code extension).
+
 Happy to contribute to open-source and volunteer projects.
-
-## Current focus
-
-In my own time I build open-source developer tools: I maintain **EVREN**, a personal MIT-licensed AI coding assistant (Rust/Python CLI and a VS Code extension).
-
-## Tech stack
-
-- **Backend:** .NET / ASP.NET Core, Node.js, GraphQL, REST, microservices
-- **Frontend:** React, Vue.js, Angular, TypeScript
-- **Data:** PostgreSQL, MongoDB
-- **Cloud & DevOps:** AWS, Azure, Docker, Kubernetes
-- **Tooling:** Rust, Python, VS Code extensions
-- **Also in side projects:** Java / Spring Boot, Go (Gin), Flutter, React Native
 
 ## Featured projects
 
@@ -44,10 +33,10 @@ Marvel Comics projects across stacks — from API wrappers and REST services to 
 
 | Period | Role | Related repos |
 | --- | --- | --- |
-| Sep 2026 – Present | Senior Software Engineer, **Anadolu Hayat Emeklilik** (Istanbul, hybrid): customer-facing digital products for life insurance and pension services with modern .NET, TypeScript and React, using AI-assisted development practices | [evren-rs](https://github.com/necmettincimen/evren-rs), [evren-vscode](https://github.com/necmettincimen/evren-vscode) (side project, Oct 2026 – Present) |
-| Jul 2025 – Sep 2026 | Senior Software Engineer, **VENHANCER** (remote): insurance proposal and workflow UIs with Vue.js and React, including AI-powered components and no-code builders; .NET and Node.js services on AWS/Azure | |
-| Aug 2023 – Jul 2025 | Senior Software Engineer, **Forceget Supply Chain Logistics** (Miami, FL, remote): logistics SaaS features end to end with React, Node.js and .NET microservices on AWS, GraphQL, PostgreSQL and MongoDB | |
-| Jan 2022 – Jul 2023 | Senior Software Engineer, **Alpata Yazılım ve Teknoloji** (Eskişehir): multi-tenant .NET Core applications on AWS/Azure with Vue.js and React dashboards | [nec-ocelot-gateway](https://github.com/necmettincimen/nec-ocelot-gateway) (2023) |
+| Sep 2026 – Present | Software Engineer, **Anadolu Hayat Emeklilik** (Istanbul, hybrid): customer-facing digital products for life insurance and pension services with modern .NET, TypeScript and React, using AI-assisted development practices. Joined in-house after 1 year via Venhancer on the same client | [evren-rs](https://github.com/necmettincimen/evren-rs), [evren-vscode](https://github.com/necmettincimen/evren-vscode) (side project, Oct 2026 – Present) |
+| Jul 2025 – Sep 2026 | Software Engineer, **VENHANCER** (remote): insurance proposal and workflow UIs with Vue.js and React, including AI-powered components and no-code builders; .NET and Node.js services on AWS/Azure | |
+| Aug 2023 – Jul 2025 | Software Engineer, **Forceget Supply Chain Logistics** (Miami, FL, remote): led a multinational team of 10+ engineers (architecture, code reviews and delivery); logistics SaaS features end to end with React, Node.js and .NET microservices on AWS, GraphQL, PostgreSQL and MongoDB | |
+| Jan 2022 – Jul 2023 | Software Engineer, **Alpata Yazılım ve Teknoloji** (Eskişehir): multi-tenant .NET Core applications on AWS/Azure with Vue.js and React dashboards | [nec-ocelot-gateway](https://github.com/necmettincimen/nec-ocelot-gateway) (2023) |
 | Jul 2021 – Dec 2021 | Software Engineer, **Alpata Yazılım ve Teknoloji** (Eskişehir): .NET Core APIs and React interfaces for enterprise web applications | |
 | Feb 2021 – Jul 2021 | Software Engineer, **Bilişim A.Ş.** (Ankara, hybrid): HR software with .NET Core and React | [cms-api](https://github.com/necmettincimen/cms-api) (2021) |
 | Jan 2020 – Jan 2021 | Software Engineer, **Alpata Yazılım ve Teknoloji** (Ankara): legacy migration to .NET Core and database design | [nec-sys](https://github.com/necmettincimen/nec-sys) (2020) |
