@@ -23,16 +23,22 @@ In my own time I build open-source developer tools: I maintain **EVREN**, a pers
 
 ## Featured projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [evren-rs](https://github.com/necmettincimen/evren-rs) · [evren-cli](https://github.com/necmettincimen/evren-cli) · [evren-vscode](https://github.com/necmettincimen/evren-vscode) | EVREN: personal open-source AI coding assistant — terminal CLI and developer tooling, with a Rust rewrite for single-binary distribution and a VS Code chat panel | Rust, Python, TypeScript |
-| [ai-core](https://github.com/necmettincimen/ai-core) | Personal open-source AI assistant Web API | .NET 10, ASP.NET Core |
-| [nec-ocelot-gateway](https://github.com/necmettincimen/nec-ocelot-gateway) | Ocelot-based API gateway for a .NET microservice architecture: routing, aggregation, auth forwarding, rate limiting | .NET, Ocelot, Docker |
-| [cms-api](https://github.com/necmettincimen/cms-api) | Content management API with JWT authentication, role-based access and a pluggable multi-database data layer | ASP.NET Core |
-| [nec-sys](https://github.com/necmettincimen/nec-sys) | Enterprise management app | Angular, DevExtreme, ASP.NET Core |
-| [task-manager](https://github.com/necmettincimen/task-manager) | Task management web app (university project) | ASP.NET Core MVC |
-| [picsum](https://github.com/necmettincimen/picsum) | Photo gallery on the Lorem Picsum API with infinite scroll, lazy loading and author filtering | React |
-| [kodluyoruz-hackathon](https://github.com/necmettincimen/kodluyoruz-hackathon) · [demo](https://necmettincimen.github.io/kodluyoruz-hackathon/) | Kodluyoruz hackathon project, 2nd place as a team | React, TypeScript, Redux |
+### EVREN — personal open-source AI coding assistant
+Terminal CLI and developer tooling with a human-in-the-loop agent workflow: a Rust rewrite for single-binary distribution, the original Python CLI, and a VS Code chat panel with streaming replies, diff-based approvals, sessions and plan agents.
+**Stack:** Rust, Python, TypeScript · **Repos:** [evren-rs](https://github.com/necmettincimen/evren-rs) · [evren-cli](https://github.com/necmettincimen/evren-cli) · [evren-vscode](https://github.com/necmettincimen/evren-vscode)
+
+### AI Core — personal open-source AI assistant Web API
+Enterprise-style AI assistant Web API built on .NET 10: streaming chat via Microsoft.Extensions.AI with a local Ollama / Llama 3 model, hybrid Redis cache, API versioning, health checks and security headers.
+**Stack:** .NET 10, ASP.NET Core, C# · **Repo:** [ai-core](https://github.com/necmettincimen/ai-core)
+
+### Marvel Universe — multi-stack comics platform
+Marvel Comics projects across stacks — from API wrappers and REST services to web and mobile clients.
+**Stack:** .NET, Java Spring Boot, Angular, Vue.js, React Native
+- [marvel-api](https://github.com/necmettincimen/marvel-api) — Marvel Comics API wrapper in .NET
+- [marvel-java-spring-boot](https://github.com/necmettincimen/marvel-java-spring-boot) — Java Spring Boot REST API for Marvel universe data
+- [marvel-web](https://github.com/necmettincimen/marvel-web) — Angular Marvel Comics web app
+- [marvel-vuejs](https://github.com/necmettincimen/marvel-vuejs) — Vue.js app to browse Marvel characters, comics and stories
+- [marvel-app](https://github.com/necmettincimen/marvel-app) — React Native + Expo mobile app
 
 ## Experience
 
@@ -47,7 +53,7 @@ In my own time I build open-source developer tools: I maintain **EVREN**, a pers
 | Jan 2020 – Jan 2021 | Software Engineer, **Alpata Yazılım ve Teknoloji** (Ankara): legacy migration to .NET Core and database design | [nec-sys](https://github.com/necmettincimen/nec-sys) (2020) |
 | Jan 2017 – Jun 2019 | Software Developer, **Tuga Teknoloji** (Malatya, part-time): web applications with ASP.NET MVC | |
 
-Related repos are personal side projects from the same period, not employer code. [task-manager](https://github.com/necmettincimen/task-manager) (2019–2020) and [picsum](https://github.com/necmettincimen/picsum) (2018) are university projects from İnönü University.
+Related repos are personal side projects from the same period, not employer code.
 
 ## Contact
 
